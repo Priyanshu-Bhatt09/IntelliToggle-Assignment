@@ -24,7 +24,7 @@ watch(
 
 <template>
   <header :class="headerClasses">
-    <div class="border-2 mx-auto w-full max-w-container px-4 sm:px-6">
+    <div class="mx-auto w-full max-w-container px-4 sm:px-6">
       <div class="flex min-h-[84px] items-center justify-between gap-6 md:min-h-[94px]">
         <NuxtLink to="/" class="inline-flex items-center">
           <!-- <span class="relative inline-grid h-[38px] w-[34px] grid-cols-2 gap-[5px]" aria-hidden="true">

@@ -406,16 +406,19 @@ const logoNames = ['Google Cloud', 'Amazon Web Services', 'Microsoft Azure', 'Di
 
         <div
           class="mt-7 grid gap-5 rounded-xl border border-[rgba(69,61,155,0.24)] bg-[#EDECF6] px-5 py-4 lg:grid-cols-[1fr_auto] lg:items-center">
-          <p class="text-base font-inter font-semibold text-[#0E121B] flex flex-row">
-            Read a 2-min case note: 
-            <p class="text-base font-inter font-semibold text-[#5F5F60]"> How a sample Flutter app shipped faster with IntelliToggle</p>
+          <p class="font-inter text-base font-semibold leading-[1.6] text-[#0E121B]">
+            Read a 2-min case note:
+            <span class="text-[#5F5F60]">
+              How a sample Flutter app shipped faster with IntelliToggle
+            </span>
           </p>
           <!-- <a href="#"
             class="inline-flex min-h-[44px] items-center justify-center rounded-[10px] bg-gradient-to-b from-gold to-gold-deep px-[18px] text-sm font-extrabold text-[#23245f] shadow-[0_12px_24px_rgba(255,177,27,0.25)]">
             Read Now
           </a> -->
           <NuxtLink
-              class="inline-flex h-fit min-h-[52px] bg-[#F9A71E] items-center justify-center rounded-[10px] px-14 font-extrabold text-xl transition hover:-translate-y-0.5">
+              to="/case-note"
+              class="inline-flex h-fit min-h-[52px] bg-[#F9A71E] cursor-pointer items-center justify-center rounded-[10px] px-14 font-extrabold text-xl transition hover:-translate-y-0.5">
               <span class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
                 Read Now
               </span>

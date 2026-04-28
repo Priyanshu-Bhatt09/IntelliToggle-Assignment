@@ -5,7 +5,7 @@ import { companyLinks, resourceLinks } from '../data/site'
 <template>
   <footer class="border-t border-line bg-[#f0efff] py-[60px] sm:py-[72px]">
     <div
-      class="mx-auto grid w-full border-2 border-black max-w-container gap-10 px-4 sm:px-6 lg:grid-cols-[1.15fr_0.8fr_0.8fr_1fr]"
+      class="mx-auto grid w-full max-w-container gap-10 px-4 sm:px-6 lg:grid-cols-[1.15fr_0.8fr_0.8fr_1fr]"
     >
       <div>
         <NuxtLink to="/" class="inline-flex items-center">
@@ -67,7 +67,7 @@ import { companyLinks, resourceLinks } from '../data/site'
         <h3 class="mb-1 mt-2 text-base font-medium font-inter text-[#5F5F60]">Subscribe to Newsletter</h3>
         <form class="grid gap-2 sm:flex sm:gap-0">
           <input
-            class="min-h-[52px] w-full rounded-[10px] border border-line bg-white px-4 text-brand-deep outline-none sm:rounded-r-none"
+            class="min-h-[52px] w-full rounded-[10px] border border-line bg-white px-4 text-brand-deep text-sm outline-none sm:rounded-r-none"
             type="email"
             placeholder="Enter email address"
             aria-label="Subscribe email"
