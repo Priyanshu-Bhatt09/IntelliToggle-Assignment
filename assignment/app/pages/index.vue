@@ -127,7 +127,7 @@ const reasons = [
         items-center 
         lg:justify-center md:justify-center
         gap-x-8 gap-y-5 sm:gap-x-10 overflow-x-auto snap-x snap-mandatory">
-          <img src="/googleCloud.svg" alt="Google Cloud" class="h-12 lg:h-16 md:h-16 mx-auto w-auto sm:h-9 shrink-0">
+          <img src="/googleCloud.svg" alt="Google Cloud" class="h-12 lg:h-16 md:h-16 w-auto sm:h-9 shrink-0">
           <img src="/amazon_aws.svg" alt="Amazon AWS" class="h-12 lg:h-16 md:h-16 w-auto sm:h-9 shrink-0">
           <img src="/microsoft_azure.svg" alt="Microsoft Azure" class="h-12 lg:h-16 md:h-16 w-auto sm:h-9 shrink-0">
           <img src="/digitalocean.svg" alt="DigitalOcean" class="h-12 lg:h-16 md:h-16 w-auto sm:h-9 shrink-0">
@@ -200,7 +200,7 @@ const reasons = [
 
             <div class="flex items-center justify-center">
               <NuxtLink to="/pricing"
-                class="hidden md:block inline-flex min-h-[46px] items-center justify-center rounded-[8px] bg-[#F9A71E] px-4 font-inter text-sm lg:text-[1.3rem] font-bold transition hover:-translate-y-0.5 lg:min-h-[50px] lg:px-14 md:px-10 md:text-[1.1rem]">
+                class="hidden md:flex min-h-[46px] items-center justify-center rounded-[8px] bg-[#F9A71E] px-4 py-2 font-inter text-sm lg:text-[1.3rem] font-bold transition hover:-translate-y-0.5 lg:min-h-[50px] lg:px-4 md:px-10 md:text-[1.1rem] ">
                 <span class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
                   Learn More
                 </span>
@@ -208,9 +208,9 @@ const reasons = [
               </NuxtLink>
 
               <NuxtLink to="/pricing" class="block md:hidden inline-flex min-h-[46px] items-center justify-center rounded-[8px] 
-         bg-gradient-to-b from-[#42389E] to-[#0F1026] 
-         px-4 font-inter text-[1.2rem]  font-bold w-full
-         text-white transition hover:-translate-y-0.5 ">
+              bg-gradient-to-b from-[#42389E] to-[#0F1026] 
+              px-4 font-inter text-[1.2rem]  font-bold w-full
+            text-white transition hover:-translate-y-0.5 ">
                 <span>
                   Learn More
                 </span>
@@ -291,12 +291,9 @@ const reasons = [
         <section class="block md:hidden  px-4 pb-[30px] pt-[28px] ">
           <div class="mx-auto w-full max-w-container ">
 
-            
-            <div
-              class="mt-[5px] flex snap-x snap-mandatory  overflow-x-auto pb-2">
-              <article v-for="plan in pricingPlans.filter(p => p.name === 'Enhance')" 
-              
-              :key="plan.name" :class="[
+
+            <div class="mt-[5px] flex snap-x snap-mandatory  overflow-x-auto pb-2">
+              <article v-for="plan in pricingPlans.filter(p => p.name === 'Enhance')" :key="plan.name" :class="[
                 'flex min-h-[730px] w-[100%] shrink-0 snap-center flex-col rounded-[14px] border p-[22px] pt-8 ',
                 plan.accent === 'featured'
                   ? 'border-[rgba(97,91,208,0.7)] bg-gradient-to-b from-[#42389E] to-[#0F1026] text-white'
@@ -315,7 +312,7 @@ const reasons = [
                       class="font-inter text-[1.24rem] w-fit font-bold tracking-[-0.03em]">
                       {{ plan.name }}
                     </h2>
-                    
+
                   </div>
 
                   <!-- badge -->
@@ -331,7 +328,7 @@ const reasons = [
 
                   <div class="flex flex-row items-end gap-4 ">
 
-                    
+
                     <h2 v-if="plan.name == 'Enhance'"
                       class="text-white text-[2.5rem] font-inter leading-[1.12]  font-bold text-center">
                       {{ plan.price }}
@@ -381,7 +378,7 @@ const reasons = [
         <div class="mt-4 flex justify-center">
 
           <NuxtLink to="/pricing"
-            class="hidden md:block inline-flex min-h-[46px] items-center justify-center rounded-[8px] bg-[#F9A71E] px-4 font-inter text-sm lg:text-[1.3rem] font-bold transition hover:-translate-y-0.5 lg:min-h-[50px] lg:px-14 md:px-10 md:text-[1.1rem]">
+            class="hidden md:flex min-h-[46px] items-center justify-center rounded-[8px] bg-[#F9A71E] px-4 font-inter text-sm lg:text-[1.3rem] font-bold transition hover:-translate-y-0.5 lg:min-h-[50px] lg:px-14 md:px-10 md:text-[1.1rem]">
 
             <!-- Tablet / Mobile -->
             <span
@@ -439,7 +436,7 @@ const reasons = [
           Why Teams Use IntelliToggle
         </h2>
 
-        <div class="mt-12 grid gap-8 md:grid-cols-3 hidden md:block">
+        <div class="mt-12 gap-8 md:grid-cols-3 hidden md:flex">
           <article v-for="reason in reasons" :key="reason.title">
             <div class="flex h-16 w-16 items-center justify-center rounded-xl bg-[#EDECF6]">
               <img :src="reason.icon" :alt="reason.title" class="h-7 w-7">
@@ -455,7 +452,7 @@ const reasons = [
         </div>
 
         <div
-          class="mt-8 hidden md:block grid gap-5 rounded-xl border border-[rgba(69,61,155,0.24)] bg-[#EDECF6] px-5 py-5 md:grid-cols-[1fr_auto] md:items-center">
+          class="mt-8 hidden md:flex gap-5 justify-between rounded-xl border border-[rgba(69,61,155,0.24)] bg-[#EDECF6] px-5 py-5 md:grid-cols-[1fr_auto] md:items-center">
           <p class="font-inter text-[1rem] font-semibold leading-[1.6] text-[#0E121B]">
             Read a 2-min case note:
             <span class="text-[#5F5F60]">
@@ -463,10 +460,11 @@ const reasons = [
             </span>
           </p>
 
-          <NuxtLink to="/case-note"
-            class="inline-flex min-h-[50px] items-center justify-center rounded-[10px] bg-[#F9A71E] px-8 font-inter text-sm font-bold text-[#1A1C3D] transition hover:-translate-y-0.5">
-            Read Now
-          </NuxtLink>
+          
+          <NuxtLink to="/pricing"
+              class="inline-flex min-h-[46px] items-center justify-center rounded-[8px] bg-[#F9A71E] px-4 font-inter text-sm lg:text-[1rem] font-bold transition hover:-translate-y-0.5 lg:min-h-[50px] lg:px-14 md:px-5 md:text-[1rem]">
+              <span class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">Read Now</span>
+            </NuxtLink>
         </div>
       </div>
     </section>

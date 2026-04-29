@@ -1,5 +1,5 @@
 <template>
-  <section class="py-[72px] sm:py-[88px]">
+  <section class="py-[50px] sm:py-[88px]">
     <div class="mx-auto w-full max-w-container px-4 sm:px-6">
       <div
         class="relative overflow-hidden rounded-[14px] bg-gradient-to-b from-[#42389E] to-[#0F1026] px-5 py-10 text-center shadow-strong sm:px-8 sm:py-12 lg:px-10"
