@@ -421,7 +421,7 @@ const reasons = [
                 Started</span>
             </NuxtLink>
 
-            <NuxtLink to="/pricing"
+            <NuxtLink to="/case-note"
               class="inline-flex min-h-[48px] items-center justify-center rounded-[10px] border-2 border-[#F9A71E] px-6 font-inter text-sm font-semibold text-[#F9A71E] transition hover:-translate-y-0.5 lg:px-14">
               Learn More
             </NuxtLink>
@@ -455,7 +455,7 @@ const reasons = [
         </div>
 
         <div
-          class="mt-8 grid gap-5 rounded-xl border border-[rgba(69,61,155,0.24)] bg-[#EDECF6] px-5 py-5 md:grid-cols-[1fr_auto] md:items-center">
+          class="mt-8 hidden md:block grid gap-5 rounded-xl border border-[rgba(69,61,155,0.24)] bg-[#EDECF6] px-5 py-5 md:grid-cols-[1fr_auto] md:items-center">
           <p class="font-inter text-[1rem] font-semibold leading-[1.6] text-[#0E121B]">
             Read a 2-min case note:
             <span class="text-[#5F5F60]">

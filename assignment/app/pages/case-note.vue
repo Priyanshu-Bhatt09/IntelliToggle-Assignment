@@ -43,45 +43,36 @@ const comparisonRows = [
   ['Use-case Focus', '✓ Dart/Flutter-centric', '✓ All languages', '✓ General-purpose']
 ] as const
 
-// const iconPaths = [
-//   'M5 6.5h4',
-//   'M5 10.5h8',
-//   'M5 14.5h6',
-//   'M15.5 8.5h3',
-//   'M15.5 12.5h3',
-//   'M8 5v11',
-//   'M14 7v7'
-// ] as const
+
 </script>
 
 <template>
-  <div class="pt-[108px]">
-    <section class="px-4 py-[72px] sm:px-6 sm:py-[88px]">
+  <div class="lg:pt-[108px] md:pt-[108px] pt-[40px]">
+    <section class="px-4 lg:py-[72px] md:py-[72px]
+    sm:px-6 sm:py-[88px]">
       <div class="mx-auto w-full max-w-container">
         <div class="mx-auto max-w-[820px] text-center">
           <h1
-            class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text font-inter text-[2rem] font-semibold leading-[1.12] text-transparent sm:text-[2.5rem] lg:text-[2.1rem]"
+            class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text font-heading text-[2rem] font-semibold leading-[1.12] text-transparent sm:text-[2.5rem] lg:text-[2.1rem]"
           >
             IntelliToggle vs Other Competitors
           </h1>
-          <p class="mt-5 font-inter text-[1.35rem] font-semibold leading-[1.3] text-[#0E121B] sm:text-[1.55rem]">
+          <p class="mt-5 text-[1.35rem] font-semibold font-heading leading-[1.3] text-[#0E121B] sm:text-[1.55rem]">
             Why Teams Choose IntelliToggle
           </p>
         </div>
 
-        <div class="mx-auto mt-14 grid max-w-[1080px] gap-x-16 border-2 border-black gap-y-10 md:grid-cols-2">
+        <div class="mx-auto mt-14 grid max-w-[1080px] gap-x-16  gap-y-10 md:grid-cols-2">
           <article
             v-for="benefit in benefits"
             :key="benefit.title"
-            class="flex items-start gap-4 border-2 border-black"
+            class="flex items-start gap-4 "
           >
             <span
               class=" inline-flex h-fit w-12 shrink-0 items-center justify-center bg-none "
               aria-hidden="true"
             >
-              <!-- <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round">
-                <path v-for="path in iconPaths" :key="path" :d="path" />
-              </svg> -->
+              
               <img src="/double-arrow-icon.png" alt="icon" width="28" height="28">
             </span>
 

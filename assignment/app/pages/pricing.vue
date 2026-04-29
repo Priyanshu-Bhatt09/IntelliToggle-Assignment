@@ -25,94 +25,35 @@ const renderComparisonValue = (value: string) => {
 </script>
 
 <template>
-  <div class=" border-2 border-black">
-    <section class="bg-[#EDECF6] px-4 pb-[54px] pt-[68px] sm:px-6 border-2 border-black">
+  <div class=" ">
+    <section class="bg-[#EDECF6] px-4 pb-[54px] pt-[68px] sm:px-6 ">
       <div class="mx-auto w-full max-w-container">
-        <!-- <h1
-          class="text-center font-heading text-[1.95rem] font-bold leading-[1.12] tracking-[-0.04em] text-brand sm:text-[2.35rem] lg:text-[3rem]"
-        >
-          Plans Built For Every Stage Of Growth
-        </h1> -->
+
         <h2
           class="bg-gradient-to-b font-inter text-center text-[1.95rem] sm:text-[2.35rem] lg:text-[3rem] font-bold leading-[1.12] from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
           Plans Built For Every Stage Of Growth
         </h2>
 
-        <div class="mt-[52px] grid gap-6 xl:grid-cols-4 md:grid-cols-2">
+        <div
+          class="mt-[52px] flex snap-x snap-mandatory gap-6 overflow-x-auto pb-2 pr-4 md:pr-6 xl:grid xl:grid-cols-4 xl:overflow-visible xl:pb-0 xl:pr-0">
           <article v-for="plan in pricingPlans" :key="plan.name" :class="[
-            'flex min-h-[730px] flex-col rounded-[14px] border p-[22px] pt-8 shadow-soft',
+            'flex min-h-[730px] w-[84%] shrink-0 snap-center flex-col rounded-[14px] border p-[22px] pt-8  sm:w-[72%] md:w-[58%] xl:w-auto xl:min-w-0',
             plan.accent === 'featured'
               ? 'border-[rgba(97,91,208,0.7)] bg-gradient-to-b from-[#42389E] to-[#0F1026] text-white'
               : 'border-[rgba(152,153,193,0.45)] bg-white'
           ]">
-            <!-- <div class="flex min-h-[42px] border-2 border-black items-center justify-between gap-3"> -->
-            <!-- <span class="relative inline-flex h-7 w-7 items-center justify-center" aria-hidden="true">
-                <span class="absolute h-[22px] w-[3px] rounded-full bg-[#8fd858]"></span>
-                <span class="absolute h-[22px] w-[3px] rotate-90 rounded-full bg-[#8fd858]"></span>
-                <span class="absolute h-4 w-[3px] rotate-45 rounded-full bg-[#8fd858]"></span>
-                <span class="absolute h-4 w-[3px] -rotate-45 rounded-full bg-[#8fd858]"></span>
-              </span> -->
-            <!-- <img src="/icon-flower.svg" alt="" width="24" height="24"> -->
-            <!-- <span
-                v-if="'spotlight' in plan"
-                class="inline-flex min-h-[34px] items-center justify-center rounded-full bg-gradient-to-b from-gold to-gold-deep px-4 text-[0.92rem] font-extrabold text-[#23245f]"
-              >
-                {{ plan.spotlight }}
-              </span> -->
-            <!-- <div
-              v-if="'spotlight' in plan"
-              class="flex items-start w-full">
-              <div
-              class="inline-flex min-h-[34px] bg-[#F9A71E] items-center justify-center rounded-[20px] px-2 font-semibold text-[0.92rem] ">
-              <span class="bg-gradient-to-b font-inter from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
+            <div class="relative">
+              <!-- Popular badge above Enhance card -->
+              <span v-if="plan.name === 'Enhance' && 'spotlight' in plan"
+                class="inline-flex min-h-[34px] items-center absolute mt-1 
+                md:left-[20%] lg:left-[50%] left-[40%]
+                -translate-x-1/2 w-fit justify-center rounded-full bg-gradient-to-b from-gold to-gold-deep px-4 text-[0.92rem] font-extrabold text-[#23245f] z-10">
                 {{ plan.spotlight }}
               </span>
-              </div>
-              </div>
-              
-            </div> -->
-
-            <!-- <div class="mt-[10px] flex items-center justify-between gap-3 border-2 border-black"> -->
-            <!-- <h2 class="font-heading text-[1.24rem] font-bold tracking-[-0.03em]">
-                {{ plan.name }}
-              </h2> -->
-            <!-- <h2 v-if="plan.name != 'Enhance'" class="bg-gradient-to-b font-inter text-center text-[1.24rem] font-bold leading-[1.12] tracking-[-0.03em] from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
-                {{ plan.name }}
-              </h2>
-              <h2 v-if="plan.name == 'Enhance'" class="font-inter text-[1.24rem] font-bold tracking-[-0.03em]">
-                {{ plan.name }}
-              </h2> -->
-
-            <!-- <span
-                class="inline-flex min-h-[34px] rotate-[-10deg] items-center justify-center rounded-full bg-[#E1E2F0] px-4 text-[0.92rem] font-extrabold text-[#4e4f87]"
-              >
-                {{ plan.badge }}
-              </span> -->
-            <!-- <div
-              class="inline-flex min-h-[34px] rotate-[-12deg] bg-[#E1E2F0] items-center justify-center rounded-[20px] px-2 font-semibold text-[0.81rem] ">
-              <span class="bg-gradient-to-b font-inter from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
-                {{ plan.badge }}
-              </span>
-              </div>
-            </div> -->
-
-            <!-- <div class="mt-[22px] flex items-end gap-2.5">
-              <span
-                :class="[
-                  'font-heading font-bold leading-[0.95] tracking-[-0.06em]',
-                  plan.unit ? 'text-[3rem] sm:text-[4rem]' : 'text-[3.2rem] sm:text-[4.3rem]'
-                ]"
-              >
-                {{ plan.price }}
-              </span>
-              <span v-if="plan.unit" class="pb-1.5 text-base font-semibold">{{ plan.unit }}</span>
-            </div> -->
-
-            <div>
               <!-- icon with name -->
-              <div class="flex flex-col items-start gap-4 border-2 border-black w-fit">
-                <img src="/icon-flower.svg" alt="" width="24" height="24">
-                <h2 v-if="plan.name == 'Enhance'" class="font-inter text-[1.24rem] font-bold tracking-[-0.03em]">
+              <div class="flex flex-col items-start gap-4  w-full">
+                <img src="/icon-flower.svg" alt="" width="24" height="24" class="w-fit">
+                <h2 v-if="plan.name == 'Enhance'" class="font-inter text-[1.24rem] w-fit font-bold tracking-[-0.03em]">
                   {{ plan.name }}
                 </h2>
                 <h2 v-if="plan.name != 'Enhance'"
@@ -122,7 +63,7 @@ const renderComparisonValue = (value: string) => {
               </div>
 
               <!-- badge -->
-              <div class="flex justify-end ml-auto border-2 border-black w-fit">
+              <div class="flex justify-end ml-auto  w-fit">
                 <div
                   class="inline-flex min-h-[34px] rotate-[-12deg] bg-[#E1E2F0] items-center justify-center rounded-[20px] px-2 font-semibold text-[0.81rem] ">
                   <span class="bg-gradient-to-b font-inter from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
@@ -131,7 +72,7 @@ const renderComparisonValue = (value: string) => {
                 </div>
               </div>
 
-              <div class="flex flex-row items-end gap-4 border-2 border-black">
+              <div class="flex flex-row items-end gap-4 ">
 
                 <h2 v-if="plan.name != 'Enhance'" :class="['bg-gradient-to-b font-inter text-center text-[1.24rem] font-bold leading-[1.12]  from-[#42389E] to-[#0F1026] bg-clip-text text-transparent',
                   plan.unit ? 'text-[2.5rem]' : 'text-[2.5rem] '
@@ -180,12 +121,7 @@ const renderComparisonValue = (value: string) => {
         </div>
 
         <div class="mt-7 flex justify-center">
-          <!-- <a
-            href="#comparison"
-            class="inline-flex min-h-[44px] items-center justify-center rounded-[10px] border border-[rgba(69,61,155,0.5)] px-[18px] text-sm font-extrabold text-brand"
-          >
-            View full price comparison
-          </a> -->
+
           <a href="#comparison"
             class="inline-flex h-fit min-h-[52px]
                 border-[#0F1026]
@@ -196,43 +132,39 @@ const renderComparisonValue = (value: string) => {
           </a>
         </div>
 
+
         <div
-          class="mt-[34px] grid gap-7 rounded-xl border border-[rgba(152,153,193,0.3)] bg-white/95 px-[22px] py-[28px] shadow-soft sm:px-[30px] sm:py-[34px] lg:grid-cols-[1fr_auto] lg:items-center">
-          <div>
-            <!-- <h3 class="font-heading text-[1.6rem] font-bold tracking-[-0.04em] text-[#23255d] sm:text-[2rem] lg:text-[2.4rem]">
-              Start your 7-day- free Sandbox Plan
-            </h3> -->
-            <h3
-              class="bg-gradient-to-b font-inter text-[1rem] sm:text-[1.6rem] lg:text-[2rem] font-bold leading-[1.12] from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
-              Start your 7-day- free Sandbox Plan
-            </h3>
-            <p class="mt-[10px] leading-[1.6] text-[#5F5F60]">
+          class="mt-8 grid gap-6 rounded-xl border border-[rgba(152,153,193,0.3)] bg-white/95 px-5 py-6 shadow-soft sm:px-7 sm:py-7 lg:grid-cols-[1fr_auto] lg:items-center md:flex md:flex-row">
+
+          <div class="md:flex md:flex-col">
+
+            <h2
+              class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text md:text-left text-center font-inter text-[1.6rem] font-bold leading-[1.12] text-transparent sm:text-[1.75rem] md:text-[2rem] lg:text-[2.35rem] md:w-fit">
+              Start Your 7-Day Free Sandbox Plan
+            </h2>
+
+            <p
+              class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text md:text-left text-center font-inter text-[0.98rem] font-extrathin leading-[1.12] text-transparent sm:text-[0.98rem] md:text-[1rem] lg:text-[1.2rem] mt-4 md:w-fit">
               Join over 1,000+ startups already growing with Untitled.
             </p>
           </div>
 
-          <div class="grid gap-4 sm:flex sm:flex-wrap">
-            <!-- <a href="#"
-              class="inline-flex min-h-[52px] items-center justify-center rounded-[10px] bg-gradient-to-b from-gold to-gold-deep px-6 font-extrabold text-[#23245f] shadow-[0_12px_24px_rgba(255,177,27,0.25)]">
-              Get Started
-            </a>
-            <a href="#comparison"
-              class="inline-flex min-h-[52px] items-center justify-center rounded-[10px] border border-[rgba(255,177,27,0.7)] px-6 font-extrabold text-gold">
+
+          <div class="grid gap-3 sm:flex sm:flex-wrap md:flex-col md:w-fit md:mx-auto lg:flex-row">
+
+            <NuxtLink to="/pricing"
+              class="inline-flex min-h-[46px] items-center justify-center rounded-[8px] bg-[#F9A71E] px-4 font-inter text-sm lg:text-[1rem] font-bold transition hover:-translate-y-0.5 lg:min-h-[50px] lg:px-14 md:px-5 md:text-[1rem]">
+              <span class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">Get
+                Started</span>
+            </NuxtLink>
+
+            <NuxtLink to="/case-note"
+              class="inline-flex min-h-[48px] items-center justify-center rounded-[10px] border-2 border-[#F9A71E] px-6 font-inter text-sm font-semibold text-[#F9A71E] transition hover:-translate-y-0.5 lg:px-14">
               Learn More
-            </a> -->
-            <a href="#"
-              class="inline-flex h-fit min-h-[52px] bg-[#F9A71E] items-center justify-center rounded-[10px] px-7 font-extrabold text-xl transition hover:-translate-y-0.5">
-              <span class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">
-                Get Started
-              </span>
-            </a>
-            <a href="#comparison"
-            class="flex h-fit  min-h-[52px] items-center justify-center rounded-[10px] border-[#F9A71E] px-7 font-semibold text-xl transition hover:-translate-y-0.5 border-2 cursor-pointer">
-            <span class="text-[#F9A71E]">
-              Learn More
-            </span>
-          </a>
+            </NuxtLink>
+
           </div>
+
         </div>
       </div>
     </section>
@@ -276,6 +208,21 @@ const renderComparisonValue = (value: string) => {
           </tbody>
         </table>
       </div>
+      <div class="flex justify-center items-center mt-4 lg:hidden">
+        <div class="flex md:flex-row flex-col md:gap-8 gap-2 ">
+        <NuxtLink to="/pricing"
+          class="inline-flex min-h-[46px] items-center justify-center rounded-[8px] bg-[#F9A71E] px-14 font-inter text-[1.2rem] lg:text-[1rem] font-bold transition hover:-translate-y-0.5 lg:min-h-[50px] lg:px-14 md:px-5 md:text-[1rem]">
+          <span class="bg-gradient-to-b from-[#42389E] to-[#0F1026] bg-clip-text text-transparent">Explore Enhance Features</span>
+        </NuxtLink>
+
+        <a 
+          class="inline-flex min-h-[48px] items-center justify-center rounded-[10px] border-2 border-[#F9A71E] px-6 font-inter text-[1.2rem] font-semibold text-[#F9A71E] transition hover:-translate-y-0.5 lg:px-14 cursor-pointer">
+          Get Early AI Access
+        </a>
+      </div>
+      </div>
+      
+
     </section>
 
     <SharedAiSection />
