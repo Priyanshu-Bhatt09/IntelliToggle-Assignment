@@ -16,3 +16,5 @@ This project is a responsive web application built with Nuxt 3, Vue 3, and Tailw
 3. Open your browser at http://localhost:3000
 
 
+## Application URL
+https://intelli-toggle-assignment.vercel.app/
