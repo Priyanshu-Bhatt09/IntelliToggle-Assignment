@@ -50,7 +50,7 @@ const reasons = [
     <section
       class="relative overflow-hidden bg-gradient-to-b from-[#443BA4] to-[#171836] pb-20 pt-[122px] sm:pt-[138px] lg:pb-24">
 
-      <div class="absolute bottom-[20%] lg:bottom-[34%] md:bottom-[34%]
+      <div class="absolute bottom-[20%] lg:bottom-[22%] md:bottom-[34%]
       left-[-18%] h-[80px] w-[135%]  bg-[#DBDDF0] opacity-95 sm:h-[90px] lg:w-[148%] 
       lg:rotate-[-20deg] md:rotate-[-20deg] rotate-[-22deg]">
 
